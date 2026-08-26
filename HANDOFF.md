@@ -67,6 +67,18 @@ Vercel build step can be a no-op if desired (see below).
 
 ## Deploying to Vercel
 
+**Framework detection gotcha:** this is a plain static site with no
+frontend framework (no Next.js, no Astro). If the Vercel dashboard's
+Framework Preset is left on "Next.js" (or another auto-detected preset) and
+`package.json` has no `next` dependency, the build fails with `No Next.js
+version detected`. `vercel.json` now pins `"framework": null` explicitly so
+this can't happen again from a dashboard misconfiguration — but if the
+Vercel **project's dashboard setting** was set to Next.js manually before
+`vercel.json` was pushed, that dashboard setting can still override the
+repo config. Fix it in **Project Settings → General → Framework Preset →
+Other**, and confirm **Root Directory** points at the repo root (the
+directory containing this `package.json`), not a subfolder.
+
 This project has two valid deployment paths. Pick one and document the
 choice in the Vercel project settings so a future deploy doesn't silently
 switch modes:
