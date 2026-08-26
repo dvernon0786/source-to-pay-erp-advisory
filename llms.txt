@@ -1,0 +1,9 @@
+# Source-to-Pay ERP Advisory
+Enterprise source-to-pay advisory resource.
+
+Project scope: 7 Level-1 pillar pages, enterprise track, ~21,000-word target, practitioner reading level, book-assessment CTA.
+
+Wave 1: contract management software; e procurement software; strategic sourcing software.
+Wave 2: supplier management software; contract management application; Oracle Fusion contract management; contract management app.
+
+The source plan flags contract management app and Salesforce contract management app as navigational; those terms should not be treated as buying-intent proof.

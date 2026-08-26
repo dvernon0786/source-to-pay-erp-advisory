@@ -1,0 +1,14 @@
+{
+  "name": "source-to-pay-erp-advisory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static source-to-pay ERP advisory microsite. Content-first, no build framework — plain HTML generated from scripts/build.mjs.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && npx --yes serve . -l 4321"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

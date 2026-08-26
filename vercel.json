@@ -1,0 +1,31 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    }
+  ],
+  "redirects": [
+    { "source": "/pillar/contract-management-software/", "destination": "/pillar/contract-management-software", "permanent": true },
+    { "source": "/pillar/e-procurement-software/", "destination": "/pillar/e-procurement-software", "permanent": true },
+    { "source": "/pillar/strategic-sourcing-software/", "destination": "/pillar/strategic-sourcing-software", "permanent": true },
+    { "source": "/pillar/supplier-management-software/", "destination": "/pillar/supplier-management-software", "permanent": true },
+    { "source": "/pillar/contract-management-application/", "destination": "/pillar/contract-management-application", "permanent": true },
+    { "source": "/pillar/oracle-fusion-contract-management/", "destination": "/pillar/oracle-fusion-contract-management", "permanent": true },
+    { "source": "/pillar/contract-management-app/", "destination": "/pillar/contract-management-app", "permanent": true },
+    { "source": "/erp-assessment/", "destination": "/erp-assessment", "permanent": true }
+  ]
+}
